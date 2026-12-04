@@ -559,3 +559,6 @@
 [submodule "libraries/drivers/adxl36x"]
 	path = libraries/drivers/adxl36x
 	url = https://github.com/mmabey/circuitpython-adxl36x.git
+[submodule "libraries/drivers/i2c_microsd"]
+	path = libraries/drivers/i2c_microsd
+	url = https://github.com/syntax1269/I2C_microSD_Expansion_CircuitPython.git
