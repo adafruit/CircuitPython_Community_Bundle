@@ -4,6 +4,10 @@ on:
   release:
     types: [published]
 
+# Uploading release assets needs contents: write. Nothing else is needed.
+permissions:
+  contents: write
+
 jobs:
   upload-release-assets:
     runs-on: ubuntu-latest
@@ -26,6 +30,9 @@ jobs:
     - uses: actions/checkout@v6
       with:
         submodules: true
+        # Later steps don't need the token, so don't leave it on disk.
+        # The submodule fetch below uses public URLs.
+        persist-credentials: false
     - name: Fetch correct submodule shas
       run: git submodule foreach 'git fetch --tags --depth 1 origin $sha1 && git checkout -q $sha1'
     - name: Install deps
