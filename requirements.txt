@@ -1,2 +1,2 @@
-circuitpython-build-tools
+circuitpython-build-tools>=1.22.2
 setuptools
