@@ -562,3 +562,6 @@
 [submodule "libraries/drivers/i2c_microsd"]
 	path = libraries/drivers/i2c_microsd
 	url = https://github.com/syntax1269/I2C_microSD_Expansion_CircuitPython.git
+[submodule "libraries/helpers/sefr"]
+	path = libraries/helpers/sefr
+	url = https://github.com/hamidkm9/CircuitPython_SEFR.git
