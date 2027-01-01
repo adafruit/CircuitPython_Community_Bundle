@@ -562,3 +562,6 @@
 [submodule "libraries/drivers/i2c_microsd"]
 	path = libraries/drivers/i2c_microsd
 	url = https://github.com/syntax1269/I2C_microSD_Expansion_CircuitPython.git
+[submodule "libraries/helpers/audiodetect"]
+	path = libraries/helpers/audiodetect
+	url = https://github.com/relic-se/CircuitPython_AudioDetect.git
