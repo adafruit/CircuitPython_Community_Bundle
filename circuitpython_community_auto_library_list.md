@@ -1,7 +1,7 @@
 # Adafruit CircuitPython Libraries
 ![Blinka Reading](https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_Bundle/main/assets/BlinkaBook.png)  
 Here is a listing of current Adafruit CircuitPython Libraries.  
-There are 188 libraries available.
+There are 189 libraries available.
 
 ## Drivers:
 * [Adafruit Soundboard](https://github.com/mmabey/Adafruit_Soundboard.git)
@@ -136,6 +136,7 @@ There are 188 libraries available.
 * [CircuitPython RV565](https://github.com/elixpo/CircuitPython_RV565.git) ([PyPi](https://pypi.org/project/circuitpython-rv565)) ([Docs](https://circuitpython-rv565.readthedocs.io/))
 * [CircuitPython RangeSlicer](https://github.com/CedarGroveStudios/CircuitPython_RangeSlicer.git)
 * [CircuitPython RotarySelect](https://github.com/FoamyGuy/CircuitPython_RotarySelect.git) ([PyPi](https://pypi.org/project/circuitpython-rotaryselect)) ([Docs](https://circuitpython-rotaryselect.readthedocs.io/))
+* [CircuitPython SEFR](https://github.com/hamidkm9/CircuitPython_SEFR.git)
 * [CircuitPython Schedule](https://github.com/cognitivegears/CircuitPython_Schedule.git) ([PyPi](https://pypi.org/project/circuitpython-schedule)) ([Docs](https://circuitpython-schedule.readthedocs.io/))
 * [CircuitPython SoftKeyboard](https://github.com/FoamyGuy/CircuitPython_SoftKeyboard.git) ([PyPi](https://pypi.org/project/circuitpython-softkeyboard)) ([Docs](https://circuitpython-softkeyboard.readthedocs.io/))
 * [CircuitPython SynthTools](https://github.com/todbot/CircuitPython_SynthTools.git) ([PyPi](https://pypi.org/project/circuitpython-synthtools)) ([Docs](https://circuitpython-synthtools.readthedocs.io/))
